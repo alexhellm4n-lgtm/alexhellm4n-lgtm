@@ -14,7 +14,7 @@ Hi, I'm Alex. Here is what I'm working on.
 <a href="https://github.com/alexhellm4n-lgtm/eldritch-dash"><img src="assets/eldritch-dash.png" alt="Eldritch Dash: a winged scholar with a lantern and a winged cat in a dark forest"></a>
 <h3><a href="https://github.com/alexhellm4n-lgtm/eldritch-dash">Eldritch Dash</a></h3>
 <p>An idle runner through a haunted coast, a cursed forest and a sunken city, with a lantern, a pair of wings and a flying cat.</p>
-<p>In development · TypeScript, Phaser 4</p>
+<p><a href="https://alexhellm4n-lgtm.github.io/eldritch-dash/">Play in your browser</a> · In development · TypeScript, Phaser 4</p>
 </td>
 </tr>
 </table>
